@@ -215,3 +215,14 @@ confidential commercial data in issues, tests, examples, or pull requests.
 ## License
 
 AgentCannabis is licensed under the [MIT License](LICENSE).
+
+## Project policies
+
+- [CODE OF CONDUCT](CODE_OF_CONDUCT.md)
+- [CHANGELOG](CHANGELOG.md)
+
+## Support development
+
+If AgentCannabis is useful to you, consider [sponsoring development on GitHub](https://github.com/sponsors/jeremylongworth-source).
+
+Part of the [PMGate ecosystem](https://pmgate.ai/).
