@@ -1,5 +1,7 @@
 # AgentCannabis
 
+![AgentCannabis banner with neutral quality-record cards and a review ledger](docs/assets/agentcannabis-banner.jpg)
+
 Portable Agent Skills for bounded Canadian cannabis compliance, quality,
 operations-governance, and evidence-review workflows.
 
@@ -14,6 +16,12 @@ responsible human or qualified professional. It is a portable Agent Skills
 repository. GitHub Copilot is one supported distribution path; the same
 packages can be loaded by local agent hosts that understand skill folders or
 project routing files.
+
+## Review a missing record
+
+Use a fictional document register and a fictional training log. Ask the agent to identify where the record index points to a missing revision, then list what the responsible reviewer still needs to confirm. Do not let it infer compliance, authorize release, or submit anything.
+
+[Read the Wiki walkthrough](https://github.com/jeremylongworth-source/AgentCannabis/wiki/Installation#review-a-missing-record).
 
 ## Release status
 
@@ -223,6 +231,6 @@ AgentCannabis is licensed under the [MIT License](LICENSE).
 
 ## Support development
 
-If AgentCannabis is useful to you, consider [sponsoring development on GitHub](https://github.com/sponsors/jeremylongworth-source).
+Help fund clearer source tracking, better fictional quality-record cases, and conservative review guidance for maintainers and responsible professionals. [Sponsor AgentCannabis development](https://github.com/sponsors/jeremylongworth-source) through GitHub Sponsors.
 
 Part of the [PMGate ecosystem](https://pmgate.ai/).
