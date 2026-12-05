@@ -1,0 +1,30 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "branch": "main",
+  "projectTitle": "PMGate AgentCannabis",
+  "description": "Canadian cannabis compliance documentation, quality-record evidence, and review handoffs for responsible professionals.",
+  "folders": [
+    "wiki"
+  ],
+  "excludeFolders": [
+    "agents",
+    "skills",
+    "skillsets",
+    "catalog",
+    "sources",
+    "specializations",
+    "tests",
+    "scripts"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "CODE_OF_CONDUCT.md",
+    "_Sidebar.md",
+    "_Footer.md"
+  ],
+  "rules": [
+    "Use the v1.0.5 tag for pinned setup. A repository readiness result does not grant regulatory, professional, filing, lot-release, or site-operating authority.",
+    "Limit help to evidence and record review. Do not give operational production, extraction, engineering, bypass, filing, or unsafe instructions.",
+    "Use current primary sources for jurisdiction-dependent claims and keep unknowns and human approval explicit."
+  ]
+}
