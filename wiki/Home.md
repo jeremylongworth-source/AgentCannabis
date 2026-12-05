@@ -55,6 +55,14 @@ The expected result preserves missing evidence, identifies source limits,
 routes regulated or hazardous decisions, and keeps approval with the
 responsible authorized human or qualified professional.
 
+## Review a missing record
+
+[Open the walkthrough](Installation#review-a-missing-record).
+
+## Support AgentCannabis
+
+Help fund clearer source tracking, better fictional quality-record cases, and conservative review guidance for maintainers and responsible professionals. [Sponsor AgentCannabis development](https://github.com/sponsors/jeremylongworth-source) through GitHub Sponsors.
+
 ## Operating principle
 
 Use the smallest package that covers the request. Treat source snapshots and

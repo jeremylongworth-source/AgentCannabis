@@ -101,6 +101,12 @@ The skill should identify the selected workflows, preserve missing evidence,
 state source limits, and route regulated or hazardous decisions to the
 responsible human or qualified professional.
 
+## Review a missing record
+
+Use a fictional document register and a fictional training log. Ask the agent to identify where the record index points to a missing revision, then list what the responsible reviewer still needs to confirm. Do not let it infer compliance, authorize release, or submit anything.
+
+This exercise uses invented records and tests whether the handoff keeps evidence gaps explicit. It does not establish regulator, quality assurance, or professional approval.
+
 ## Troubleshooting
 
 - If `gh skill` is unavailable, update GitHub CLI or use the portable local
